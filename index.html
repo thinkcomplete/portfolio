@@ -14,7 +14,6 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:-apple-
 .spinner{width:40px;height:40px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin 0.9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .load-msg{color:var(--muted);font-size:13px}
-/* CSV Upload */
 #csv-upload{display:none;align-items:center;justify-content:center;min-height:100vh;padding:40px}
 .upload-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:40px;max-width:520px;width:100%;text-align:center}
 .upload-icon{font-size:48px;margin-bottom:16px}
@@ -31,11 +30,11 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:-apple-
 .hint strong{color:var(--text);display:block;margin-bottom:4px}
 #upload-error{color:var(--red);font-size:12px;margin-top:12px;display:none}
 #file-name{color:var(--green);font-size:12px;margin-top:8px;display:none}
-/* App */
 #app{display:none}
 .topbar{background:var(--card);border-bottom:1px solid var(--border);padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
 .topbar h1{font-size:16px;font-weight:600;color:var(--accent)}
 .meta{color:var(--muted);font-size:12px}
+.fx-badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:10px;background:rgba(210,153,34,.15);color:var(--yellow);margin-left:6px;font-weight:600}
 .badge-src{display:inline-block;padding:2px 7px;border-radius:10px;font-size:10px;font-weight:600;margin-left:6px}
 .badge-csv{background:rgba(210,153,34,.2);color:var(--yellow)}
 .badge-live{background:rgba(63,185,80,.2);color:var(--green);animation:pulse 2s infinite}
@@ -47,37 +46,29 @@ html,body{height:100%;background:var(--bg);color:var(--text);font-family:-apple-
 .tab{padding:11px 18px;cursor:pointer;white-space:nowrap;color:var(--muted);border-bottom:2px solid transparent;font-size:13px;font-weight:500}
 .tab.active{color:var(--accent);border-bottom-color:var(--accent)}
 .tab:hover{color:var(--text)}
-.tc{display:none;padding:18px}
-.tc.active{display:block}
+.tc{display:none;padding:18px}.tc.active{display:block}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
 .g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:14px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px}
-.kpi{text-align:center}
-.kpi .lbl{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
-.kpi .val{font-size:24px;font-weight:700}
-.kpi .sub{color:var(--muted);font-size:11px;margin-top:3px}
+.kpi{text-align:center}.kpi .lbl{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.kpi .val{font-size:24px;font-weight:700}.kpi .sub{color:var(--muted);font-size:11px;margin-top:3px}
 h3{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.3px;padding:7px 9px;text-align:left;border-bottom:1px solid var(--border)}
 td{padding:7px 9px;border-bottom:1px solid #1c2128}
 tr:hover td{background:#1c2128}
 .badge{display:inline-block;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600}
-.buy{background:rgba(63,185,80,.2);color:var(--green)}
-.hold{background:rgba(88,166,255,.2);color:var(--accent)}
-.trim{background:rgba(240,136,62,.2);color:var(--orange)}
-.b-stk{background:rgba(88,166,255,.15);color:var(--accent)}
-.b-etf{background:rgba(188,140,255,.15);color:var(--purple)}
-.b-cry{background:rgba(240,136,62,.15);color:var(--orange)}
+.buy{background:rgba(63,185,80,.2);color:var(--green)}.hold{background:rgba(88,166,255,.2);color:var(--accent)}.trim{background:rgba(240,136,62,.2);color:var(--orange)}
+.b-stk{background:rgba(88,166,255,.15);color:var(--accent)}.b-etf{background:rgba(188,140,255,.15);color:var(--purple)}.b-cry{background:rgba(240,136,62,.15);color:var(--orange)}
+.ccy-tag{display:inline-block;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:600;margin-left:3px}
+.ccy-usd{background:rgba(63,185,80,.15);color:var(--green)}.ccy-cad{background:rgba(88,166,255,.15);color:var(--accent)}
 .mb{margin-bottom:14px}
 .sb{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px}
-.sb .cnt{font-size:32px;font-weight:700;margin:4px 0}
-.sb .hlbl{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:2px}
-.sb .nholds{font-size:12px;color:var(--muted);margin-bottom:10px}
-.sb .tlist{max-height:160px;overflow-y:auto;padding:5px 0;border-top:1px solid var(--border)}
+.sb .cnt{font-size:32px;font-weight:700;margin:4px 0}.sb .hlbl{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:2px}
+.sb .nholds{font-size:12px;color:var(--muted);margin-bottom:10px}.sb .tlist{max-height:160px;overflow-y:auto;padding:5px 0;border-top:1px solid var(--border)}
 .sb .trow{font-family:'SF Mono',Menlo,Consolas,monospace;font-size:11px;padding:3px 0;display:flex;gap:6px;align-items:baseline}
-.sb .tsym{color:var(--text);font-weight:700;min-width:46px}
-.sb .tname{color:var(--muted);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px}
+.sb .tsym{color:var(--text);font-weight:700;min-width:46px}.sb .tname{color:var(--muted);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px}
 .sb .tprice{color:var(--accent);white-space:nowrap;font-size:11px}
 .search{background:#1c2128;border:1px solid var(--border);border-radius:6px;padding:7px 12px;color:var(--text);width:280px;font-size:13px;margin-bottom:12px}
 .search:focus{outline:none;border-color:var(--accent)}
@@ -86,29 +77,24 @@ tr:hover td{background:#1c2128}
 </style>
 </head>
 <body>
-
-<div id="loading">
-  <div class="spinner"></div>
-  <div class="load-msg">Connecting to Wealthica...</div>
-</div>
+<div id="loading"><div class="spinner"></div><div class="load-msg">Connecting...</div></div>
 
 <div id="csv-upload" style="display:none;align-items:center;justify-content:center;min-height:100vh;padding:40px">
   <div class="upload-box">
-    <div class="upload-icon">📂</div>
+    <div class="upload-icon">&#128194;</div>
     <h2>Upload Your Portfolio CSV</h2>
     <p>Export your positions from Questrade or Wealthsimple as a CSV file, then drop it below to generate your full portfolio dashboard.</p>
     <div class="drop-zone" id="drop-zone" onclick="document.getElementById('csv-file-input').click()">
-      <div class="dz-icon">⬆️</div>
+      <div class="dz-icon">&#11014;</div>
       <p><strong>Click to browse</strong> or drag &amp; drop your CSV here</p>
       <p style="margin-top:6px;font-size:11px">Supports Questrade, Wealthsimple, and most broker exports</p>
     </div>
     <input type="file" id="csv-file-input" accept=".csv" onchange="handleFileSelect(event)">
-    <div id="file-name"></div>
-    <div id="upload-error"></div>
+    <div id="file-name"></div><div id="upload-error"></div>
     <div class="hint-row">
-      <div class="hint"><strong>📥 Questrade</strong>Accounts &rarr; Holdings &rarr; Export CSV</div>
-      <div class="hint"><strong>📥 Wealthsimple</strong>Activity &rarr; Export &rarr; Positions</div>
-      <div class="hint"><strong>📋 Any CSV with:</strong>Ticker, Shares, Buy Price columns</div>
+      <div class="hint"><strong>&#128229; Questrade</strong>Accounts &rarr; Holdings &rarr; Export CSV</div>
+      <div class="hint"><strong>&#128229; Wealthsimple</strong>Activity &rarr; Export &rarr; Positions</div>
+      <div class="hint"><strong>&#128203; Any CSV with:</strong>Ticker, Shares, Buy Price, Currency columns</div>
     </div>
   </div>
 </div>
@@ -116,7 +102,7 @@ tr:hover td{background:#1c2128}
 <div id="app">
   <div class="topbar">
     <div>
-      <h1>&#128202; Portfolio Analysis <span class="badge-src" id="data-badge">CSV</span></h1>
+      <h1>&#128202; Portfolio Analysis <span class="badge-src" id="data-badge">CSV</span><span class="fx-badge" id="fx-badge">1 USD = 1.36 CAD</span></h1>
       <div class="meta" id="meta-line"></div>
     </div>
     <div class="topbar-btns">
@@ -131,41 +117,35 @@ tr:hover td{background:#1c2128}
     <div class="tab" onclick="showTab('recs',this)">&#128161; Recommendations</div>
     <div class="tab" onclick="showTab('risk',this)">&#128737; Risk</div>
   </div>
-
   <div id="tab-overview" class="tc active">
     <div class="g4 mb" id="kpi-row"></div>
     <div class="g2 mb">
-      <div class="card"><h3>Sector Allocation</h3><div style="position:relative;height:250px"><canvas id="sdough"></canvas></div></div>
-      <div class="card"><h3>Asset Type</h3><div style="position:relative;height:250px"><canvas id="tdough"></canvas></div></div>
+      <div class="card"><h3>Sector Allocation (CAD)</h3><div style="position:relative;height:250px"><canvas id="sdough"></canvas></div></div>
+      <div class="card"><h3>Asset Type (CAD)</h3><div style="position:relative;height:250px"><canvas id="tdough"></canvas></div></div>
     </div>
     <div class="g2 mb">
-      <div class="card"><h3>Account Breakdown</h3><div style="position:relative;height:220px"><canvas id="acctbar"></canvas></div></div>
-      <div class="card"><h3>Top 10 Holdings</h3><div style="position:relative;height:220px"><canvas id="top10bar"></canvas></div></div>
+      <div class="card"><h3>Account Breakdown (CAD)</h3><div style="position:relative;height:220px"><canvas id="acctbar"></canvas></div></div>
+      <div class="card"><h3>Top 10 Holdings (CAD)</h3><div style="position:relative;height:220px"><canvas id="top10bar"></canvas></div></div>
     </div>
   </div>
-
   <div id="tab-sectors" class="tc">
-    <div class="card mb"><h3>Sector Net Worth</h3><div style="position:relative;height:320px"><canvas id="sbar"></canvas></div></div>
-    <div class="card"><h3>Sector Breakdown</h3><table id="stbl"></table></div>
+    <div class="card mb"><h3>Sector Net Worth (CAD)</h3><div style="position:relative;height:320px"><canvas id="sbar"></canvas></div></div>
+    <div class="card"><h3>Sector Breakdown (CAD)</h3><table id="stbl"></table></div>
   </div>
-
   <div id="tab-holdings" class="tc">
     <input class="search" id="hsearch" placeholder="Search ticker, name, account..." oninput="filterH()">
     <div class="card" style="overflow-x:auto"><table><thead><tr>
       <th>Ticker</th><th>Name</th><th>Account</th><th>Type</th><th>Sector</th>
-      <th>Qty</th><th>Avg Cost</th><th>Mkt Price</th><th>Invested</th><th>Mkt Value</th><th>P&amp;L</th><th>Return</th><th>Alloc</th>
+      <th>Qty</th><th>Avg Cost</th><th>Mkt Price</th><th>Invested</th><th>Mkt Value</th><th>P&amp;L</th><th>Return</th><th>Alloc (CAD)</th>
     </tr></thead><tbody id="htbody"></tbody></table></div>
   </div>
-
   <div id="tab-recs" class="tc">
     <div class="g3 mb" id="sigboxes"></div>
     <div class="card" style="overflow-x:auto">
-      <table><thead><tr>
-        <th>Ticker</th><th>Signal</th><th>Current</th><th>Target</th><th>Upside</th><th>Your Return</th><th>Value</th>
-      </tr></thead><tbody id="rectbody"></tbody></table>
+      <table><thead><tr><th>Ticker</th><th>CCY</th><th>Signal</th><th>Current</th><th>Target</th><th>Upside</th><th>Your Return</th><th>Value (CAD)</th></tr></thead>
+      <tbody id="rectbody"></tbody></table>
     </div>
   </div>
-
   <div id="tab-risk" class="tc">
     <div class="g2 mb">
       <div class="card"><h3>Risk Radar</h3><div style="max-width:360px;margin:0 auto"><canvas id="radar"></canvas></div></div>
@@ -178,31 +158,56 @@ tr:hover td{background:#1c2128}
 <script>
 const COLORS=["#58a6ff","#3fb950","#d29922","#f85149","#bc8cff","#f0883e","#79c0ff","#7ee787","#ffa657","#ff7b72","#e2c08d","#56d364","#388bfd"];
 const KNOWN_ETFS=new Set(['VFV','VUN','XQQ','XEQT','XLK','XLP','XLE','XLY','XLV','XLF','GLD','IAU','VNQ','VEA','VEE','VCN','VAB','VSB','VRIF','AIPO','SPY','QQQ','IVV','VOO','VTI','BND','AGG','TLT','IEF','SHY','GDX','GDXJ','HXT','HXS','ZEB','ZWB','XIC','XIU','XEF','ZAG','SCHD','SPHD','HDV','VIG','DVY','VYM','JEPI','JEPQ','DIVO','CASH','PSA','CSAV','CBIL']);
-const SECTOR_MAP={AAPL:'Technology',MSFT:'Technology',NVDA:'Technology',AMZN:'Technology',GOOG:'Comm Services',GOOGL:'Comm Services',META:'Comm Services',NFLX:'Comm Services',TSLA:'Consumer Disc',MCD:'Consumer Disc',NKE:'Consumer Disc',WMT:'Consumer Staples',KO:'Consumer Staples',PG:'Consumer Staples',COST:'Consumer Staples',V:'Financials',MA:'Financials',BAC:'Financials',CM:'Financials',MFC:'Financials',TD:'Financials',RY:'Financials',BNS:'Financials',BMO:'Financials',ENB:'Energy',SU:'Energy',CNQ:'Energy',CVX:'Energy',XOM:'Energy',LMT:'Defense/Industrials',RTX:'Defense/Industrials',CAT:'Industrials',BA:'Industrials',VRTX:'Healthcare',PFE:'Healthcare',JNJ:'Healthcare',UNH:'Healthcare',ABBV:'Healthcare',LLY:'Healthcare',PANW:'Technology',PLTR:'Technology',CRM:'Technology',ORCL:'Technology',QBTS:'Technology',IONQ:'Technology',FTS:'Utilities',EMA:'Utilities',AQN:'Utilities',VFV:'Broad Equity ETF',VUN:'Broad Equity ETF',XEQT:'Broad Equity ETF',VCN:'Broad Equity ETF',XIU:'Broad Equity ETF',XLK:'Technology ETF',XQQ:'Technology ETF',AIPO:'Technology ETF',XLE:'Energy ETF',XLY:'Consumer Disc ETF',XLP:'Consumer Staples ETF',XLV:'Healthcare ETF',XLF:'Financials ETF',IAU:'Gold/Commodities',GLD:'Gold/Commodities',VNQ:'Real Estate',VAB:'Fixed Income ETF',VSB:'Fixed Income ETF',ZAG:'Fixed Income ETF',VEA:'Intl ETF',VEE:'Emerging Mkts ETF',BTCCAD:'Crypto',ETHCAD:'Crypto',SOLCAD:'Crypto'};
+// Known Canadian-listed tickers (trade in CAD by default)
+const CAD_TICKERS=new Set(['RY','TD','BNS','BMO','CM','NA','ENB','SU','CNQ','TRP','PPL','MFC','SLF','GWO','POW','FFH','ATD','CP','CNR','WCN','BCE','T','TELUS','FTS','EMA','AQN','H','BIP','BAM','BN','SHOP','NVEI','CSU','LSPD','VFV','XEQT','VCN','XIU','ZEB','HXT','HXS','ZAG','VAB','VSB','VUN','XQQ','XLK','AIPO','ZWB','XIC','XEF','VRIF','CBIL','PSA','CSAV','HXQ','HXH','CASH']);
+const SECTOR_MAP={AAPL:'Technology',MSFT:'Technology',NVDA:'Technology',AMZN:'Technology',GOOG:'Comm Services',GOOGL:'Comm Services',META:'Comm Services',NFLX:'Comm Services',TSLA:'Consumer Disc',MCD:'Consumer Disc',NKE:'Consumer Disc',WMT:'Consumer Staples',KO:'Consumer Staples',PG:'Consumer Staples',COST:'Consumer Staples',V:'Financials',MA:'Financials',BAC:'Financials',CM:'Financials',MFC:'Financials',TD:'Financials',RY:'Financials',BNS:'Financials',BMO:'Financials',NA:'Financials',ENB:'Energy',SU:'Energy',CNQ:'Energy',CVX:'Energy',XOM:'Energy',TRP:'Energy',LMT:'Defense/Industrials',RTX:'Defense/Industrials',CAT:'Industrials',BA:'Industrials',CP:'Industrials',CNR:'Industrials',WCN:'Industrials',VRTX:'Healthcare',PFE:'Healthcare',JNJ:'Healthcare',UNH:'Healthcare',ABBV:'Healthcare',LLY:'Healthcare',PANW:'Technology',PLTR:'Technology',CRM:'Technology',ORCL:'Technology',QBTS:'Technology',IONQ:'Technology',SHOP:'Technology',CSU:'Technology',FTS:'Utilities',EMA:'Utilities',AQN:'Utilities',BCE:'Communication Services',T:'Communication Services',VFV:'Broad Equity ETF',XEQT:'Broad Equity ETF',VCN:'Broad Equity ETF',XIU:'Broad Equity ETF',VUN:'Broad Equity ETF',XLK:'Technology ETF',XQQ:'Technology ETF',AIPO:'Technology ETF',XLE:'Energy ETF',XLY:'Consumer Disc ETF',XLP:'Consumer Staples ETF',XLV:'Healthcare ETF',XLF:'Financials ETF',IAU:'Gold/Commodities',GLD:'Gold/Commodities',VNQ:'Real Estate',VAB:'Fixed Income ETF',VSB:'Fixed Income ETF',ZAG:'Fixed Income ETF',ZEB:'Financials ETF',VEA:'Intl ETF',VEE:'Emerging Mkts ETF',BTCCAD:'Crypto',ETHCAD:'Crypto',SOLCAD:'Crypto'};
 
-let addon, _holdings=[], _charts={}, _dataSource='csv';
+let addon,_holdings=[],_charts={},_dataSource='csv',_fxRate=1.36,_fxLive=false;
+
+// ── FX rate ───────────────────────────────────────────────────────────────────
+async function fetchFxRate(){
+  try{
+    const r=await fetch('https://open.er-api.com/v6/latest/USD');
+    const d=await r.json();
+    if(d&&d.rates&&d.rates.CAD){_fxRate=d.rates.CAD;_fxLive=true;}
+  }catch(e){}
+  document.getElementById('fx-badge').textContent='1 USD = '+_fxRate.toFixed(4)+' CAD'+(_fxLive?' (live)':' (est.)');
+}
+
+function toCad(val,ccy){return ccy==='USD'?val*_fxRate:val;}
+
+// ── Currency inference for CSV (when no currency column) ──────────────────────
+function inferCurrency(sym){
+  const u=sym.toUpperCase().replace('.TO','').replace('.TSX','').replace('.T','');
+  if(sym.toUpperCase().endsWith('.TO')||sym.toUpperCase().endsWith('.TSX'))return'CAD';
+  if(CAD_TICKERS.has(u))return'CAD';
+  // Crypto priced in CAD already
+  if(/^(BTC|ETH|SOL|XRP|ADA)CAD$/.test(u))return'CAD';
+  return'USD';
+}
 
 function classify(sym,desc){
   const u=sym.toUpperCase();
-  if(/^(BTC|ETH|SOL|XRP|ADA|DOT)/.test(u)&&u.endsWith('CAD')) return 'Crypto';
-  if(KNOWN_ETFS.has(u)) return 'ETF';
+  if(/^(BTC|ETH|SOL|XRP|ADA).*(CAD|USD)$/.test(u))return'Crypto';
+  if(KNOWN_ETFS.has(u.replace('.TO','')))return'ETF';
   const d=(desc||'').toUpperCase();
-  if(d.includes('ETF')||d.includes('INDEX FUND')||d.includes('ISHARES')||d.includes('VANGUARD')) return 'ETF';
-  return 'STK';
+  if(d.includes('ETF')||d.includes('INDEX FUND')||d.includes('ISHARES')||d.includes('VANGUARD'))return'ETF';
+  return'STK';
 }
-function getSector(sym){ return SECTOR_MAP[sym.toUpperCase()]||'Other'; }
+function getSector(sym){return SECTOR_MAP[sym.toUpperCase().replace('.TO','').replace('.TSX','')]||'Other';}
 function getSignal(pct,cur,cost){
-  if(pct>300) return {signal:'TRIM',target:cost*2.5,upside:-25};
-  if(pct<-30)  return {signal:'SELL',target:cur*1.1, upside:10};
-  if(pct>80)   return {signal:'HOLD',target:cur*1.12,upside:12};
-  return {signal:'BUY',target:cur*1.18,upside:18};
+  if(pct>300)return{signal:'TRIM',target:cost*2.5,upside:-25};
+  if(pct<-30) return{signal:'SELL',target:cur*1.1,upside:10};
+  if(pct>80)  return{signal:'HOLD',target:cur*1.12,upside:12};
+  return{signal:'BUY',target:cur*1.18,upside:18};
 }
 function setLoadMsg(m){const e=document.querySelector('.load-msg');if(e)e.textContent=m;}
 function fmt(n){return Math.round(Math.abs(n)).toLocaleString();}
 function sign(n){return n>=0?'+':'-';}
 
-// Wealthica init
-try {
+// ── Wealthica init ─────────────────────────────────────────────────────────────
+fetchFxRate();
+try{
   addon=new Addon();
   addon.on('init',async function(){
     setLoadMsg('Fetching from Wealthica...');
@@ -213,19 +218,15 @@ try {
     }catch(e){showCsvUpload();}
   });
   addon.on('update',async function(){
-    if(_dataSource==='live'){try{const [p,i]=await Promise.all([addon.api.getPositions(),addon.api.getInstitutions()]);if(p&&p.length)processWealthicaData(p,i);}catch(e){}}
+    if(_dataSource==='live'){try{const[p,i]=await Promise.all([addon.api.getPositions(),addon.api.getInstitutions()]);if(p&&p.length)processWealthicaData(p,i);}catch(e){}}
   });
-} catch(e){
-  document.getElementById('loading').style.display='none';
-  showCsvUpload();
-}
+}catch(e){document.getElementById('loading').style.display='none';showCsvUpload();}
 
-// CSV Upload
+// ── CSV upload UI ──────────────────────────────────────────────────────────────
 function showCsvUpload(){
   document.getElementById('loading').style.display='none';
   document.getElementById('app').style.display='none';
-  const el=document.getElementById('csv-upload');
-  el.style.display='flex';
+  const el=document.getElementById('csv-upload');el.style.display='flex';
   const dz=document.getElementById('drop-zone');
   dz.ondragover=e=>{e.preventDefault();dz.classList.add('drag-over');};
   dz.ondragleave=()=>dz.classList.remove('drag-over');
@@ -241,15 +242,14 @@ function processFile(file){
     try{
       const h=parseCSV(e.target.result);
       if(!h||h.length===0){showUploadErr('No portfolio data found. Make sure the CSV has Ticker, Shares and Cost columns.');return;}
-      _dataSource='csv';
-      renderDashboard(h);
-    }catch(err){showUploadErr('Error reading file: '+err.message);}
+      _dataSource='csv';renderDashboard(h);
+    }catch(err){showUploadErr('Error: '+err.message);}
   };
   r.readAsText(file,'utf-8');
 }
 function showUploadErr(m){const e=document.getElementById('upload-error');e.textContent='Warning: '+m;e.style.display='block';}
 
-// CSV Parser
+// ── CSV parser ─────────────────────────────────────────────────────────────────
 function parseCSV(text){
   text=text.replace(/^﻿/,'').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
   const lines=text.split('\n').filter(l=>l.trim());
@@ -260,7 +260,7 @@ function parseCSV(text){
     if(cols.some(c=>/symbol|ticker|holding/.test(c))||cols.some(c=>/shares|quantity|units/.test(c))){hi=i;headers=cols;break;}
   }
   if(hi===-1)return[];
-  const ci=patterns=>{for(const p of patterns){const x=headers.findIndex(h=>new RegExp(p,'i').test(h));if(x!==-1)return x;}return -1;};
+  const ci=ps=>{for(const p of ps){const x=headers.findIndex(h=>new RegExp(p,'i').test(h));if(x!==-1)return x;}return-1;};
   const SC=ci(['symbol','ticker','holding','security']);
   const QC=ci(['shares','quantity','units','qty']);
   const CC=ci(['average.cost','avg.cost','book.value.per','cost.per','buy.price','purchase.price','book.price','average price']);
@@ -271,6 +271,7 @@ function parseCSV(text){
   const GAC=ci(['gain.\\$','unrealized.gain','p&l','profit/loss','gain/loss$']);
   const AC=ci(['account','account.type','account.name']);
   const DC=ci(['description','company','security.name']);
+  const CURC=ci(['^currency$','^ccy$','^curr$','currency code']);
   if(SC===-1||QC===-1)return[];
   const holdings=[];
   for(let i=hi+1;i<lines.length;i++){
@@ -279,8 +280,7 @@ function parseCSV(text){
     const sym=cStr(v[SC]);
     if(!sym||sym.length>12)continue;
     if(/^(total|cash|subtotal|grand|--)/i.test(sym))continue;
-    const qty=cNum(v[QC]);
-    if(!qty)continue;
+    const qty=cNum(v[QC]);if(!qty)continue;
     let costPs=CC!==-1?cNum(v[CC]):0;
     let bookVal=BVC!==-1?cNum(v[BVC]):0;
     if(!costPs&&bookVal&&qty)costPs=bookVal/qty;
@@ -296,19 +296,19 @@ function parseCSV(text){
     const acct=AC!==-1?(cStr(v[AC])||'Portfolio'):'Portfolio';
     const desc=DC!==-1?(cStr(v[DC])||sym):sym;
     const curPrice=mktPrice||(qty?mktVal/qty:costPs);
-    holdings.push({sym:sym.toUpperCase(),desc,acct,ccy:'CAD',asset:classify(sym,desc),sector:getSector(sym),qty,cost_ps:costPs,mkt_price:curPrice,pos_cost:bookVal||costPs*qty,mkt_val:mktVal,pnl:gainAmt,pct_ret:gainPct,alloc_pct:0});
+    // Detect currency: column → .TO suffix → known CAD list → default USD
+    let ccy='USD';
+    if(CURC!==-1){const cv=cStr(v[CURC]).toUpperCase();if(cv==='CAD'||cv==='USD')ccy=cv;}
+    else ccy=inferCurrency(sym);
+    holdings.push({sym:sym.toUpperCase(),desc,acct,ccy,asset:classify(sym,desc),sector:getSector(sym),qty,cost_ps:costPs,mkt_price:curPrice,pos_cost:bookVal||costPs*qty,mkt_val:mktVal,pnl:gainAmt,pct_ret:gainPct,alloc_pct:0,cad_mv:toCad(mktVal,ccy),cad_cost:toCad(bookVal||costPs*qty,ccy)});
   }
   return holdings;
 }
-function splitCSV(line){
-  const r=[];let cur='',inQ=false;
-  for(let i=0;i<line.length;i++){const c=line[i];if(c==='"'){inQ=!inQ;}else if(c===','&&!inQ){r.push(cur);cur='';}else cur+=c;}
-  r.push(cur);return r;
-}
+function splitCSV(line){const r=[];let cur='',inQ=false;for(let i=0;i<line.length;i++){const c=line[i];if(c==='"'){inQ=!inQ;}else if(c===','&&!inQ){r.push(cur);cur='';}else cur+=c;}r.push(cur);return r;}
 function cStr(v){if(v==null)return'';return String(v).replace(/^["'\s]+|["'\s]+$/g,'').trim();}
 function cNum(v){if(v==null)return 0;const s=String(v).replace(/[$,%\s"']/g,'');const n=parseFloat(s);return isNaN(n)?0:n;}
 
-// Wealthica data processor
+// ── Wealthica data processor ───────────────────────────────────────────────────
 function processWealthicaData(positions,institutions){
   const am={};
   if(institutions)institutions.forEach(inst=>(inst.investments||[]).forEach(inv=>{const t=(inv.type||'').toUpperCase();const n=inv.account_number?` (${inv.account_number})`:'';am[inv._id]=`${inst.name} ${t}${n}`.trim();}));
@@ -320,9 +320,9 @@ function processWealthicaData(positions,institutions){
     let gp=parseFloat(pos.gain_percent)||0;
     if(gp!==0&&Math.abs(gp)<5&&Math.abs(bv)>100)gp*=100;
     let acct='Unknown';
-    const il=pos.investments||[];
-    if(il.length>0){const id=il[0].investment||il[0]._id||il[0];acct=am[id]||String(id);}
-    holdings.push({sym,desc:(sec.name||sym).trim(),acct,ccy:(sec.currency||'USD').toUpperCase(),asset:classify(sym,sec.name||''),sector:getSector(sym),qty,cost_ps:qty?bv/qty:0,mkt_price:parseFloat(sec.last_price)||0,pos_cost:bv,mkt_val:mv,pnl:ga,pct_ret:gp,alloc_pct:0});
+    const il=pos.investments||[];if(il.length>0){const id=il[0].investment||il[0]._id||il[0];acct=am[id]||String(id);}
+    const ccy=(sec.currency||'USD').toUpperCase();
+    holdings.push({sym,desc:(sec.name||sym).trim(),acct,ccy,asset:classify(sym,sec.name||''),sector:getSector(sym),qty,cost_ps:qty?bv/qty:0,mkt_price:parseFloat(sec.last_price)||0,pos_cost:bv,mkt_val:mv,pnl:ga,pct_ret:gp,alloc_pct:0,cad_mv:toCad(mv,ccy),cad_cost:toCad(bv,ccy)});
   }
   if(!holdings.length){showCsvUpload();return;}
   renderDashboard(holdings);
@@ -334,42 +334,49 @@ function refreshData(){
     document.getElementById('loading').style.display='flex';
     setLoadMsg('Refreshing...');
     addon.api.getPositions().then(p=>{if(p&&p.length)addon.api.getInstitutions().then(i=>processWealthicaData(p,i));}).catch(()=>{});
-  } else showCsvUpload();
+  }else showCsvUpload();
 }
 
-// Render
+// ── Render dashboard ───────────────────────────────────────────────────────────
 function renderDashboard(holdings){
+  // Use CAD-converted values for all aggregates
   let tmv=0,tc=0;
-  holdings.forEach(h=>{tmv+=h.mkt_val;tc+=h.pos_cost;});
+  holdings.forEach(h=>{
+    h.cad_mv=toCad(h.mkt_val,h.ccy);
+    h.cad_cost=toCad(h.pos_cost,h.ccy);
+    tmv+=h.cad_mv;tc+=h.cad_cost;
+  });
   if(tmv===0)tmv=tc;
-  holdings.forEach(h=>{h.alloc_pct=tmv?h.mkt_val/tmv*100:0;});
+  holdings.forEach(h=>{h.alloc_pct=tmv?h.cad_mv/tmv*100:0;});
   _holdings=holdings;
   const tp=tmv-tc,tr=tc?tp/tc*100:0;
+
   const smap={},accts={};let stk=0,etf=0,cry=0;
   holdings.forEach(h=>{
-    smap[h.sector]=(smap[h.sector]||0)+h.mkt_val;
+    smap[h.sector]=(smap[h.sector]||0)+h.cad_mv;
     if(!accts[h.acct])accts[h.acct]={mv:0,cost:0};
-    accts[h.acct].mv+=h.mkt_val;accts[h.acct].cost+=h.pos_cost;
-    if(h.asset==='ETF')etf+=h.mkt_val;else if(h.asset==='Crypto')cry+=h.mkt_val;else stk+=h.mkt_val;
+    accts[h.acct].mv+=h.cad_mv;accts[h.acct].cost+=h.cad_cost;
+    if(h.asset==='ETF')etf+=h.cad_mv;else if(h.asset==='Crypto')cry+=h.cad_mv;else stk+=h.cad_mv;
   });
   const ss=Object.entries(smap).sort((a,b)=>b[1]-a[1]);
   const thresh=tmv*0.04;const sdL=[],sdV=[];let ov=0;
   ss.forEach(([s,v])=>{if(v>=thresh){sdL.push(s);sdV.push(Math.round(v));}else ov+=v;});
   if(ov>0){sdL.push('Others');sdV.push(Math.round(ov));}
-  const top10=[...holdings].sort((a,b)=>b.mkt_val-a.mkt_val).slice(0,10);
+  const top10=[...holdings].sort((a,b)=>b.cad_mv-a.cad_mv).slice(0,10);
   const aL=Object.keys(accts);
   const allSL=ss.map(([s])=>s),allSV=ss.map(([,v])=>Math.round(v));
 
   const badge=document.getElementById('data-badge');
   if(_dataSource==='live'){badge.textContent='LIVE';badge.className='badge-src badge-live';}
   else{badge.textContent='CSV';badge.className='badge-src badge-csv';}
+  document.getElementById('fx-badge').textContent='1 USD = '+_fxRate.toFixed(4)+' CAD'+(_fxLive?' (live)':' (est.)');
   const today=new Date().toLocaleDateString('en-CA',{year:'numeric',month:'short',day:'numeric'});
-  document.getElementById('meta-line').textContent=`${today} · ${aL.length} account${aL.length!==1?'s':''} · ${holdings.length} positions`;
+  document.getElementById('meta-line').textContent=`${today} · ${aL.length} account${aL.length!==1?'s':''} · ${holdings.length} positions · Base currency: CAD`;
 
   document.getElementById('kpi-row').innerHTML=[
-    {lbl:'Total Net Worth',val:'$'+fmt(tmv),sub:'Portfolio value',col:'var(--accent)'},
-    {lbl:'Total Invested',val:'$'+fmt(tc),sub:'Cost basis',col:'var(--text)'},
-    {lbl:'Total Profit',val:sign(tp)+'$'+fmt(Math.abs(tp)),sub:'Unrealized P&L',col:tp>=0?'var(--green)':'var(--red)'},
+    {lbl:'Total Net Worth',val:'C$'+fmt(tmv),sub:'All positions in CAD',col:'var(--accent)'},
+    {lbl:'Total Invested',val:'C$'+fmt(tc),sub:'Cost basis in CAD',col:'var(--text)'},
+    {lbl:'Total Profit',val:sign(tp)+'C$'+fmt(Math.abs(tp)),sub:'Unrealized P&L in CAD',col:tp>=0?'var(--green)':'var(--red)'},
     {lbl:'Overall Return',val:(tr>=0?'+':'')+tr.toFixed(1)+'%',sub:'Since inception',col:tr>=0?'var(--green)':'var(--red)'},
   ].map(k=>`<div class="card kpi"><div class="lbl">${k.lbl}</div><div class="val" style="color:${k.col}">${k.val}</div><div class="sub">${k.sub}</div></div>`).join('');
 
@@ -380,24 +387,24 @@ function renderDashboard(holdings){
   _charts.sdough=new Chart(document.getElementById('sdough'),{type:'doughnut',data:{labels:sdL,datasets:[{data:sdV,backgroundColor:COLORS,borderWidth:1,borderColor:'#0f1117'}]},options:{...CD,cutout:'65%',plugins:{legend:{position:'right',labels:{color:'#8b949e',font:{size:10},boxWidth:10,padding:8}}}}});
   const tL=['Stocks','ETFs'];const tV=[Math.round(stk),Math.round(etf)];if(cry>0){tL.push('Crypto');tV.push(Math.round(cry));}
   _charts.tdough=new Chart(document.getElementById('tdough'),{type:'doughnut',data:{labels:tL,datasets:[{data:tV,backgroundColor:['#58a6ff','#bc8cff','#f0883e'],borderWidth:1,borderColor:'#0f1117'}]},options:{...CD,cutout:'65%',plugins:{legend:{position:'right',labels:{color:'#8b949e',font:{size:11},boxWidth:12}}}}});
-  _charts.acctbar=new Chart(document.getElementById('acctbar'),{type:'bar',data:{labels:aL,datasets:[{label:'Invested',data:aL.map(a=>Math.round(accts[a].cost)),backgroundColor:'rgba(88,166,255,.4)',borderColor:'#58a6ff',borderWidth:1},{label:'Net Worth',data:aL.map(a=>Math.round(accts[a].mv)),backgroundColor:'rgba(63,185,80,.4)',borderColor:'#3fb950',borderWidth:1}]},options:{...CD,scales:{x:{grid:{color:'#21262d'}},y:{grid:{color:'#21262d'},ticks:{callback:v=>'$'+(v/1000).toFixed(0)+'K'}}}}});
-  _charts.top10bar=new Chart(document.getElementById('top10bar'),{type:'bar',data:{labels:top10.map(h=>h.sym),datasets:[{label:'Mkt Value',data:top10.map(h=>Math.round(h.mkt_val)),backgroundColor:'rgba(88,166,255,.5)',borderColor:'#58a6ff',borderWidth:1}]},options:{...CD,indexAxis:'y',scales:{x:{grid:{color:'#21262d'},ticks:{callback:v=>'$'+(v/1000).toFixed(0)+'K'}},y:{grid:{color:'#21262d'}}}}});
-  _charts.sbar=new Chart(document.getElementById('sbar'),{type:'bar',data:{labels:allSL,datasets:[{label:'Net Worth',data:allSV,backgroundColor:COLORS,borderWidth:0}]},options:{...CD,indexAxis:'y',scales:{x:{grid:{color:'#21262d'},ticks:{callback:v=>'$'+(v/1000).toFixed(0)+'K'}},y:{grid:{color:'#21262d'},ticks:{font:{size:10}}}}}});
+  _charts.acctbar=new Chart(document.getElementById('acctbar'),{type:'bar',data:{labels:aL,datasets:[{label:'Invested (CAD)',data:aL.map(a=>Math.round(accts[a].cost)),backgroundColor:'rgba(88,166,255,.4)',borderColor:'#58a6ff',borderWidth:1},{label:'Net Worth (CAD)',data:aL.map(a=>Math.round(accts[a].mv)),backgroundColor:'rgba(63,185,80,.4)',borderColor:'#3fb950',borderWidth:1}]},options:{...CD,scales:{x:{grid:{color:'#21262d'}},y:{grid:{color:'#21262d'},ticks:{callback:v=>'C$'+(v/1000).toFixed(0)+'K'}}}}});
+  _charts.top10bar=new Chart(document.getElementById('top10bar'),{type:'bar',data:{labels:top10.map(h=>h.sym+(h.ccy==='USD'?' &#x24;':'')),datasets:[{label:'CAD Value',data:top10.map(h=>Math.round(h.cad_mv)),backgroundColor:'rgba(88,166,255,.5)',borderColor:'#58a6ff',borderWidth:1}]},options:{...CD,indexAxis:'y',scales:{x:{grid:{color:'#21262d'},ticks:{callback:v=>'C$'+(v/1000).toFixed(0)+'K'}},y:{grid:{color:'#21262d'}}}}});
+  _charts.sbar=new Chart(document.getElementById('sbar'),{type:'bar',data:{labels:allSL,datasets:[{label:'CAD Value',data:allSV,backgroundColor:COLORS,borderWidth:0}]},options:{...CD,indexAxis:'y',scales:{x:{grid:{color:'#21262d'},ticks:{callback:v=>'C$'+(v/1000).toFixed(0)+'K'}},y:{grid:{color:'#21262d'},ticks:{font:{size:10}}}}}});
 
-  document.getElementById('stbl').innerHTML='<tr><th>Sector</th><th>Value</th><th>Allocation</th><th>Risk</th></tr>'+ss.map(([s,v])=>{const al=(v/tmv*100).toFixed(1);const rk=al>25?'High':al>10?'Med':'Low';const rc=rk==='High'?'#f85149':rk==='Med'?'#d29922':'#3fb950';return`<tr><td>${s}</td><td>$${(v/1000).toFixed(1)}K</td><td>${al}%</td><td style="color:${rc};font-weight:600">${rk}</td></tr>`;}).join('');
+  document.getElementById('stbl').innerHTML='<tr><th>Sector</th><th>Value (CAD)</th><th>Allocation</th><th>Risk</th></tr>'+ss.map(([s,v])=>{const al=(v/tmv*100).toFixed(1);const rk=al>25?'High':al>10?'Med':'Low';const rc=rk==='High'?'#f85149':rk==='Med'?'#d29922':'#3fb950';return`<tr><td>${s}</td><td>C$${(v/1000).toFixed(1)}K</td><td>${al}%</td><td style="color:${rc};font-weight:600">${rk}</td></tr>`;}).join('');
 
   buildH(holdings);
 
   const seen=new Set(),recs=[];
-  [...holdings].sort((a,b)=>b.mkt_val-a.mkt_val).forEach(h=>{
+  [...holdings].sort((a,b)=>b.cad_mv-a.cad_mv).forEach(h=>{
     if(seen.has(h.sym))return;seen.add(h.sym);
     const cur=h.mkt_price||(h.qty?h.mkt_val/h.qty:h.cost_ps);
-    const {signal,target,upside}=getSignal(h.pct_ret,cur,h.cost_ps);
+    const{signal,target,upside}=getSignal(h.pct_ret,cur,h.cost_ps);
     let hint;
     if(signal==='BUY')hint=`@ $${cur.toFixed(2)}  →  target $${target.toFixed(0)} (+${upside.toFixed(0)}%)`;
     else if(signal==='HOLD')hint=`@ $${cur.toFixed(2)}  →  fair value $${target.toFixed(0)} (+${upside.toFixed(0)}%)`;
     else hint=`@ $${cur.toFixed(2)}  →  trim above $${target.toFixed(0)} (${((cur-target)/target*100).toFixed(0)}% above)`;
-    recs.push({sym:h.sym,signal,cur,target,upside,ret:h.pct_ret,mv:Math.round(h.mkt_val),sn:h.desc.slice(0,18),hint});
+    recs.push({sym:h.sym,ccy:h.ccy,signal,cur,target,upside,ret:h.pct_ret,cad_mv:Math.round(h.cad_mv),sn:h.desc.slice(0,18),hint});
   });
   const bkts={BUY:[],HOLD:[],TRIM:[]};
   recs.forEach(r=>{const k=r.signal==='SELL'?'TRIM':r.signal;if(bkts[k])bkts[k].push(r);});
@@ -406,14 +413,25 @@ function renderDashboard(holdings){
     const rows=items.map(r=>`<div class="trow"><span class="tsym">${r.sym}</span><span class="tname">${r.sn}</span><span class="tprice">${r.hint}</span></div>`).join('');
     return`<div class="sb"><div class="hlbl">${c.label}</div><div class="cnt" style="color:${c.cc}">${items.length}</div><div class="nholds">${items.length} holding${items.length!==1?'s':''}</div><div class="tlist">${rows||'<div style="color:var(--muted);font-size:12px;padding:5px 0">None</div>'}</div></div>`;
   }).join('');
-  document.getElementById('rectbody').innerHTML=recs.map(r=>{const uc=r.upside>=0?'#3fb950':'#f85149';const rc2=r.ret>=0?'#3fb950':'#f85149';const bc2=r.signal==='BUY'?'buy':r.signal==='HOLD'?'hold':'trim';return`<tr><td><strong>${r.sym}</strong></td><td><span class="badge ${bc2}">${r.signal}</span></td><td>$${r.cur.toFixed(2)}</td><td>$${r.target.toFixed(0)}</td><td style="color:${uc}">${r.upside>=0?'+':''}${r.upside.toFixed(0)}%</td><td style="color:${rc2}">${r.ret>=0?'+':''}${r.ret.toFixed(1)}%</td><td>$${(r.mv/1000).toFixed(1)}K</td></tr>`;}).join('');
+  document.getElementById('rectbody').innerHTML=recs.map(r=>{
+    const uc=r.upside>=0?'#3fb950':'#f85149',rc2=r.ret>=0?'#3fb950':'#f85149',bc2=r.signal==='BUY'?'buy':r.signal==='HOLD'?'hold':'trim';
+    const ct=r.ccy==='USD'?'ccy-usd':'ccy-cad';
+    return`<tr><td><strong>${r.sym}</strong></td><td><span class="ccy-tag ${ct}">${r.ccy}</span></td><td><span class="badge ${bc2}">${r.signal}</span></td><td>$${r.cur.toFixed(2)}</td><td>$${r.target.toFixed(0)}</td><td style="color:${uc}">${r.upside>=0?'+':''}${r.upside.toFixed(0)}%</td><td style="color:${rc2}">${r.ret>=0?'+':''}${r.ret.toFixed(1)}%</td><td>C$${(r.cad_mv/1000).toFixed(1)}K</td></tr>`;
+  }).join('');
 
   const techPct=allSL.reduce((a,s,i)=>s.includes('Tech')||s.includes('Comm')?a+allSV[i]:a,0)/tmv*100;
   const topA=Math.max(...holdings.map(h=>h.alloc_pct));
   const ds=Math.min(10,Math.round(holdings.length/6)+2),cs=topA>30?2:topA>20?5:topA>10?7:9,sb2=techPct>50?3:techPct>35?5:7;
-  _charts.radar=new Chart(document.getElementById('radar'),{type:'radar',data:{labels:['Diversification','Concentration','Currency','Sector Balance','Volatility','Income'],datasets:[{label:'Your Portfolio',data:[ds,cs,5,sb2,6,4],backgroundColor:'rgba(88,166,255,.15)',borderColor:'#58a6ff',borderWidth:2,pointBackgroundColor:'#58a6ff'},{label:'Benchmark',data:[7,7,7,7,7,7],backgroundColor:'rgba(63,185,80,.1)',borderColor:'#3fb950',borderWidth:1,borderDash:[4,4],pointBackgroundColor:'#3fb950'}]},options:{...CD,scales:{r:{min:0,max:10,grid:{color:'#30363d'},angleLines:{color:'#30363d'},ticks:{display:false},pointLabels:{color:'#8b949e',font:{size:10}}}}}});
-  document.getElementById('rfactors').innerHTML='<tr><th>Factor</th><th>Level</th><th>Notes</th></tr>'+[{f:'Tech Concentration',l:techPct>50?'High':'Med',d:`Tech+Comm = ${techPct.toFixed(1)}%`},{f:'Largest Position',l:topA>15?'High':'Med',d:`Top holding = ${topA.toFixed(1)}%`},{f:'Diversification',l:holdings.length>25?'Low':holdings.length>15?'Med':'High',d:`${holdings.length} positions, ${aL.length} accounts`},{f:'Currency Risk',l:'Med',d:'Mixed CAD/USD exposure'}].map(f=>{const lc=f.l==='High'?'#f85149':f.l==='Med'?'#d29922':'#3fb950';return`<tr><td>${f.f}</td><td style="color:${lc};font-weight:600">${f.l}</td><td style="color:var(--muted);font-size:12px">${f.d}</td></tr>`;}).join('');
-  document.getElementById('execsum').innerHTML=`Portfolio of <strong>${holdings.length} positions</strong> across <strong>${aL.length} account${aL.length!==1?'s':''}</strong>. Total return <strong style="color:${tr>=0?'#3fb950':'#f85149'}">${tr>=0?'+':''}${tr.toFixed(1)}%</strong>. ${tp>=0?'Up':'Down'} <strong style="color:${tp>=0?'#3fb950':'#f85149'}">$${fmt(Math.abs(tp))}</strong> overall. Data: <strong>${_dataSource==='live'?'Wealthica Live':'CSV Import'}</strong>.`;
+  const usdCount=holdings.filter(h=>h.ccy==='USD').length;
+  const usdPct=(holdings.filter(h=>h.ccy==='USD').reduce((a,h)=>a+h.cad_mv,0)/tmv*100).toFixed(0);
+  _charts.radar=new Chart(document.getElementById('radar'),{type:'radar',data:{labels:['Diversification','Concentration','Currency','Sector Balance','Volatility','Income'],datasets:[{label:'Your Portfolio',data:[ds,cs,usdPct>60?3:usdPct>40?5:7,sb2,6,4],backgroundColor:'rgba(88,166,255,.15)',borderColor:'#58a6ff',borderWidth:2,pointBackgroundColor:'#58a6ff'},{label:'Benchmark',data:[7,7,7,7,7,7],backgroundColor:'rgba(63,185,80,.1)',borderColor:'#3fb950',borderWidth:1,borderDash:[4,4],pointBackgroundColor:'#3fb950'}]},options:{...CD,scales:{r:{min:0,max:10,grid:{color:'#30363d'},angleLines:{color:'#30363d'},ticks:{display:false},pointLabels:{color:'#8b949e',font:{size:10}}}}}});
+  document.getElementById('rfactors').innerHTML='<tr><th>Factor</th><th>Level</th><th>Notes</th></tr>'+[
+    {f:'Tech Concentration',l:techPct>50?'High':'Med',d:`Tech+Comm = ${techPct.toFixed(1)}% of portfolio`},
+    {f:'Largest Position',l:topA>15?'High':'Med',d:`Top holding = ${topA.toFixed(1)}% of portfolio`},
+    {f:'Diversification',l:holdings.length>25?'Low':holdings.length>15?'Med':'High',d:`${holdings.length} positions across ${aL.length} accounts`},
+    {f:'Currency Risk',l:usdPct>60?'High':usdPct>30?'Med':'Low',d:`USD exposure = ${usdPct}% of portfolio (${usdCount} positions)`},
+  ].map(f=>{const lc=f.l==='High'?'#f85149':f.l==='Med'?'#d29922':'#3fb950';return`<tr><td>${f.f}</td><td style="color:${lc};font-weight:600">${f.l}</td><td style="color:var(--muted);font-size:12px">${f.d}</td></tr>`;}).join('');
+  document.getElementById('execsum').innerHTML=`Portfolio of <strong>${holdings.length} positions</strong> across <strong>${aL.length} account${aL.length!==1?'s':''}</strong>. Base currency: <strong>CAD</strong> (rate: 1 USD = ${_fxRate.toFixed(4)} CAD). Total return <strong style="color:${tr>=0?'#3fb950':'#f85149'}">${tr>=0?'+':''}${tr.toFixed(1)}%</strong>. ${tp>=0?'Up':'Down'} <strong style="color:${tp>=0?'#3fb950':'#f85149'}">C$${fmt(Math.abs(tp))}</strong> overall. USD exposure: <strong>${usdPct}%</strong> of portfolio.`;
 
   document.getElementById('loading').style.display='none';
   document.getElementById('csv-upload').style.display='none';
@@ -421,11 +439,28 @@ function renderDashboard(holdings){
   showTab('overview',document.querySelector('.tab'));
 }
 
+// ── Holdings table ─────────────────────────────────────────────────────────────
 function buildH(data){
   document.getElementById('htbody').innerHTML=data.map(h=>{
     const rc=h.pct_ret>=0?'#3fb950':'#f85149';
     const bc=h.asset==='ETF'?'b-etf':h.asset==='Crypto'?'b-cry':'b-stk';
-    return`<tr><td><strong>${h.sym}</strong></td><td style="color:var(--muted);max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${h.desc}</td><td style="font-size:11px;color:var(--muted)">${h.acct}</td><td><span class="badge ${bc}">${h.asset}</span></td><td style="font-size:11px">${h.sector}</td><td>${h.qty%1===0?h.qty:h.qty.toFixed(4)}</td><td>$${(h.cost_ps||0).toFixed(2)}</td><td>${h.mkt_price&&h.mkt_price!==h.cost_ps?'$'+h.mkt_price.toFixed(2):'—'}</td><td>$${(h.pos_cost/1000).toFixed(1)}K</td><td>$${(h.mkt_val/1000).toFixed(1)}K</td><td style="color:${rc}">${(h.pnl||0)>=0?'+':''}${(h.pnl||0).toFixed(0)}</td><td style="color:${rc}">${(h.pct_ret||0)>=0?'+':''}${(h.pct_ret||0).toFixed(1)}%</td><td>${(h.alloc_pct||0).toFixed(1)}%</td></tr>`;
+    const ct=h.ccy==='USD'?'ccy-usd':'ccy-cad';
+    // Holdings table shows NATIVE currency values
+    return`<tr>
+      <td><strong>${h.sym}</strong> <span class="ccy-tag ${ct}">${h.ccy}</span></td>
+      <td style="color:var(--muted);max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${h.desc}</td>
+      <td style="font-size:11px;color:var(--muted)">${h.acct}</td>
+      <td><span class="badge ${bc}">${h.asset}</span></td>
+      <td style="font-size:11px">${h.sector}</td>
+      <td>${h.qty%1===0?h.qty:h.qty.toFixed(4)}</td>
+      <td>${h.ccy}$${(h.cost_ps||0).toFixed(2)}</td>
+      <td>${h.mkt_price&&Math.abs(h.mkt_price-h.cost_ps)>0.001?h.ccy+'$'+h.mkt_price.toFixed(2):'—'}</td>
+      <td>${h.ccy}$${(h.pos_cost/1000).toFixed(1)}K</td>
+      <td>${h.ccy}$${(h.mkt_val/1000).toFixed(1)}K</td>
+      <td style="color:${rc}">${(h.pnl||0)>=0?'+':''}${(h.pnl||0).toFixed(0)}</td>
+      <td style="color:${rc}">${(h.pct_ret||0)>=0?'+':''}${(h.pct_ret||0).toFixed(1)}%</td>
+      <td>${(h.alloc_pct||0).toFixed(1)}%</td>
+    </tr>`;
   }).join('');
 }
 function filterH(){const q=document.getElementById('hsearch').value.toLowerCase();buildH(_holdings.filter(h=>h.sym.toLowerCase().includes(q)||(h.desc||'').toLowerCase().includes(q)||h.acct.toLowerCase().includes(q)||(h.sector||'').toLowerCase().includes(q)));}
